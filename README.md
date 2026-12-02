@@ -27,6 +27,10 @@ I have since not had any time to maintain this list and it's incomplete and slig
 [Tests by Texas Ace](https://budgetlightforum.com/t/complete-list-of-texas-ace-led-tests-with-user-adjustable-comparison-chart/49231)
 
 
+## Credits
+All information compiled from LED Datasheets and the generous LED testers and flashlight modders on budgetlightforum
+
+
 ## License
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/cc-zero.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 https://creativecommons.org/publicdomain/zero/1.0/
