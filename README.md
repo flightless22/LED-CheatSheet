@@ -11,6 +11,22 @@ I have since not had any time to maintain this list and it's incomplete and slig
 ## LED Foot print compatibility preview
 ![led footprints preview](led_footprints_preview.png)
 
+
+
+## More resources
+[Spectral Comparison of Lights](https://www.hcri.io/)
+
+[Quick Guide to Popular LEDS - UPDATED FOR 2024 by LuxWad](https://budgetlightforum.com/t/leds-other-stuff-reference-guide/23020/1)
+
+[2013: LEDs & Other Stuff - (Reference Guide) by CRX](https://budgetlightforum.com/t/quick-guide-to-popular-leds-updated-for-2024/218708)
+
+[Tests by Koef](https://budgetlightforum.com/t/koef3s-led-tests/219342)
+
+[Tests by Djozz](https://budgetlightforum.com/t/djozz-tests/36909)
+
+[Tests by Texas Ace](https://budgetlightforum.com/t/complete-list-of-texas-ace-led-tests-with-user-adjustable-comparison-chart/49231)
+
+
 ## License
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/cc-zero.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 https://creativecommons.org/publicdomain/zero/1.0/
