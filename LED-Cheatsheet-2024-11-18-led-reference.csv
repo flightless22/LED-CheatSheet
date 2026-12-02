@@ -1,141 +1,141 @@
-Name,Manufacturer,Datasheet,Origin,Date,Status,Footprint,Size (mm),Class,Vf min,Vf Max,If Min,If Max,If Surge,If “Sweet spot”,If Tested Max,Tests,Discussion,CCT,RA,R9,R12,Rosy Bin,Lens,Shape,Die,Bond,Dimensions (WxH mm),De-dome Method,View Angle,Chip Area ,Light Emission Area,Luminous flux,Electrically isolated ,Luminous efficacy,Max. Temperature Tj,Thermal resistance,Pd ,Lifespan,Max Reverse Current,Max Reflow cycles,Heating Reflow time,Operating Temp,Storage Temp
-SST-12 WxS,Luminus,SST-12-WxS,CN,2023 ,✔,3535,3.45x3.45,3v,,3.1,,1.5 A,3.6 A,2 A,3.2 A,koef3,,"5000K,5700K,6500K",65-70,,,,Domed,Round,Single ,,,,120°,2.64 mm²,1.2 mm2,,✔,"typ. 174 lm/W @ 350 mA, 85°C (6500K)",150°C,typ. 4.9 °C/W,,,,,, -40 – 100 °C, -40 – 100 °C
-SST-12 WxH,Luminus,SST-12-WxH,CN,2023 ,✔,3535,3.45x3.45,3v,,2.9,,1.5 A,2.5 A,,,,,"2700K,3000K,3500K,4000K",>95,50,,,Domed,Round,Single ,,,,120°,,1.2 mm2,,✔,"typ. 113 lm/W @ 350 mA, 85°C (3000K)",150°C,typ. 4.9 °C/W,4.9 ,,,,, -40 – 100 °C, -40 – 100 °C
-SST-12 WH Gen2,Luminus,SST-12-WH Gen 2,CN,-,-,3535,,3v,,,,1.5 A,2.5 A,,,,,"2700K,3000K,3500K,4000K",>95,50,,,Domed,Round,Single ,,,,120°,2.0 mm²,2.0 mm²,,✔,,150°C,typ. 4.9 °C/W,5,,,,, -40 – 100 °C, -40 – 100 °C
-SST-12 WS Gen2,Luminus,SST-12-WS Gen 2,CN,-,-,3535,,3v,,,,2.4 A,3.6 A,,,,,"5000K,5700K,6500K",70,,,,Domed,Round,Single ,,,,120°,2.0 mm²,,,,,150°C,typ. 4.9 °C/W,"130°c 8.0w, 150°c 6w",,,,, -40 – 100 °C, -40 – 100 °C
-SST-20 WxH,Luminus,SST-20-WxH,CN,2018,✔,3535,,3v,2.5,3.1,0.2,2 A,,5 A,6 A,maukka,,"2700K,3000K,3500K,4000K",>95,50,,,Domed,Square,Single ,Wire,,Dome Slice,120°,2.0 mm²,,,,"typ. 130 lm/W @ 350 mA, 85°C (3000k)",115°C,typ. 1.6 °C/W,,,,,, -40 – 100 °C, -40 – 100 °C
-SST-20 WxS,Luminus,SST-20-WxS,CN,2018,✔,3535,,3v,,,,3 A,,5 A,6 A,maukka,,"5000K,5700K,6500K","64,70",,,✔ rare,Domed,Square,Single ,Wire,,Dome Slice,120°,2.0 mm²,,,,"typ. 206 lm/W @ 350 mA, 85°C (6500k)",150°C,typ. 1.6 ° C/W,,,,,,,
-SST-20 WH Gen2,Luminus,SST-20-WH Gen 2,CN,-,-,3535,,3v,,,,2 A,3 A,,,,,"2700K,3000K,3500K,4000K",95,50,,,Domed,Square,Single ,,,,120°,2.0 mm²,,,,,150°C,,7w,,,,, -40 – 100 °C, -40 – 100 °C
-SST-20 WS Gen2,Luminus,SST-20-WS Gen 2,CN,-,-,3535,,3v,,,,3 A,4 A,,,,,"5000K,5700K,6500K",70,,,,Domed,Square,Single ,,,,120°,2.0 mm²,,,,,150°C,,,,,,, -40 – 100 °C, -40 – 100 °C
-SST-70,Luminus,SST-70X-W,CN,,,5050,,6v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-SST-70,Luminus,SST-70X-W,CN,,,5050,,12v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-SST-25,Luminus,SST-25-WES,CN,-,-,3535,,3v,,,,3.75 A,5 A,,,,,"5000K,5700K,6500 K",70,,,,Domed,Square,,,,,120°,,,,,,150°C,typ. 1.2 ° C/W,13w,,,,, -40 – 100 °C, -40 – 100 °C
-SFT-20,Luminus,N/A,CN,-,-,3535,,3v,,,,1.8 A,,2 A,,,,,,,,,Flat,Square,,,,,,,,,,,,,,,,,,,
-SFT-40 WxS,Luminus,SFT-40-WxS,CN,,✔,5050,,3v,,,,8 A,,,,,,,,,,,Flat,Square,,,,-,,,,,,,,,,,,,,,
-SFT-40 WxH,Luminus,SFT-40-WxH,CN,,✔,5050,,3v,,,,4 A,,,,,,,,,,,Flat,Square,,,,-,,,,,,,,,,,,,,,
-SFT-70 WxS,Luminus,SFT-70X-WxS,CN,,✔,5050,,6v,,,,7A,,,,koef3,,,,,,✔ rare,,,,,,-,,,,,,,,,,,,,,,
-SFT-70 WxS,Luminus,SFT-70X-WxS,CN,,✔,5050,,12v,,,,3.5A,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-SFT-70 WxH,Luminus,SFT-70X-WxH,CN,,✔,5050,,6v,,,,7A,,,,koef3,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-SFT-70 WxH,Luminus,SFT-70X-WxH,CN,,✔,5050,,12v,,,,3.5A,,,,koef3,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-SBT-90.2,Luminus,SBT-90-WxS Gen 2,CN,,✔,9090,,3v,,,,18 A,,,,djozz,,"5700K,6500K",70,,,,"Flat,Window",Square,,,,-,,,,,,,150°C,,,,,,,,
-LH351A,Samsung,LH351A,KR,2011,✘,3535,,3v,,,,1.5 A,,,,,,"2700K,3500K,3000K,4000K,5000K,5700K,6500,7500K","68,70,80,90",,,,Domed,Square,,,,,125°,,,,,,150°C,"typ. 4, max 6  ℃/W ",,,,2,, -40 – 85 °C,
-LH351B,Samsung,LH351B,KR,,✘,3535,,3v,,,,1.5 A,,,,,,"2200K,2700K,3000K,3500K,4000K,5000K,5700K,6500K ","70,80,90",,,,Domed,Square,,,,,,,,177 lm @ 350 mA ,,typ. 188 lm/W @ 350 mA,,,,,,,,,
-LH351C,Samsung,LH351C,KR,,✘,3535,,3v,,,,2 A,,,,,,"2200K,2700K,3000K,3500K,4000K,5000K,5700K,6500K","70,80,90",,,,Domed,Square,,,,,,,,351 lm @ 700 Ma,,typ. 178 lm/W @ 700 Ma,,,,,,,,,
-LH351D,Samsung,LH351D,KR,2017,✔,3535,,3v,,,,3 A,,4 A,,"Texas Ace, maukka",,"2700K,3000K,3500K,4000K,5000K,5700K,6500K","70,80,90",,,,Domed,Square,,,,Dome Slice,,,,,,,,,,,,,,,
-119C,Nichia,NVSW119CT,JP,2016,✘,,,3v,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,,,,,,,
-119D,Nichia,N/A,JP,,✘,,,3v,,,,,,3 A,3.5 A,djozz,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-119F,Nichia,NVSW119FT-E,JP,2019,✔,,,3v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-119F-V1,Nichia,NVSW119F-V1,JP,2020,✔,3535,3.5x3.5,3v,,,,,,,,,,,,,,,,,,,3.1 x 2.3,,,,,,,,,,,,,,,,
-144AM,Nichia,NV4L144AM,JP,2017,✔,,5.0x5.0,6v,,,,3 A,4 A,,,,,,"70,80,90","0,50",,,,,,,4.6 x 3.15,,,,,,,,150°C,"typ. 1.2, max 2.3 °C/W",19.8w,,85mA,,, -40 – 100 °C, -40 – 100 °C
-219A,Nichia,NVSL219AT-H1,JP,2012,✘,3535,,3v,,,,1.5 A,,2.4 A,3.4 A,koef3,,"2700K,3000K,3500K,4000K,4500K",85,70,,,Domed,Square,Single ,Flip chip,,,,,,,,,150°C,"typ. 7, max 12 ℃/W",,,85mA,,, -40 – 100 °C, -40 – 100 °C
-219B,Nichia,NVSW219BT,JP,2012,✘,3535,,3v,,,,1.5 A,,3 A,4 A,,,"2700K,3000K,3500K,4000K,4500K",90,80,,✔,Domed,Square,,,,,,,,,,,150°C,,,,,2,,,
-219B-V1,Nichia,NVSA219BT-V1,JP,2014?,✔,3535,,3v,,,,1.5 A,,3 A,4 A,djozz,,"2700K,3000K,3500K,4000K,5000K,5700K",90,80,,✔,Domed,Square,,,,,,,,,,,150°C,,,,85mA,2,, -40 – 100 °C, -40 – 100 °C
-219C,Nichia,NVSL219CT,JP,2016,✘,3535,,3v,,,,,,6 A,,Texas Ace,,,90,50,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-219C-v2,Nichia,NVSW219C-V2,JP,-,-,3535,,3v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-219D,Nichia,NVSW219DT,JP,,✘,3535,3.5x3.5,3v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-219F,Nichia,N/A,JP,2019,✔,3535,,3v,,,,,,,,djozz,,,,,,,,,,,,,,,,,,,,,,,,,,,
-219F-V1,Nichia,NVSW219F-V1,JP,2020,✔,3535,,3v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-219F-V2,Nichia,NVSW219F-V2,JP,2022,✔,3535,,3v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-229A,Nichia,N/A,JP,,✘,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-319A,Nichia,NVSW319A,JP,,✘,3535,,3v,,,,,,,,,,,,,,,Domed,Hexagonal,,,,,,,,,,,,,,,,,,,
-319B,Nichia,NVSW319B,JP,2019,✔,3535,,3v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-519A,Nichia,NVSW519A,JP,2020,✔,3535,,3v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-519A-V1,Nichia,NVSW519AT-E,JP,2022,✔,3535,3.5x3.5,3v,,,,2.2 A,,5 A,7.6 A,koef3,,"1800K,2000K,2200K,2500K,2700K,3000K,3500K,4000K,5000K,5700K","70,80,90","0,80",,✔,Domed,Square,Single ,Flip chip,,Youtube,?,,,,,,150°C,"typ. 2, max 3.0 ℃/W",7.04w,,85mA,,, -40 – 105 °C, -40 – 105 °C
-719A,Nichia,NVSW719ACT,JP,2023,✔,3535,,6v,,,,,,,,djozz,,"2700K,3000K,4000K,5000K",90,50,,,Domed,Square,,,,,120°,,,,,,,,,,,,,,
-B35A,Nichia,,JP,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-E21A,Nichia,NVSWE21A,JP,,✘,,,3v,,,,,,,,,,,,,,✔,Flat,Square,,,,-,,,,,,,,,,,,,,,
-E21A-V1,Nichia,NVSWE21A-V1,JP,2022,✔,,,3v,,,,,,,,,,,,,,✔,,,,,,-,,,,,,,,,,,,,,,
-E17A,Nichia,NCSLE17A,JP,2021,✔,,,3v,,,,,,,,,,,,,,✔,Flat,Square,,,,-,,,,,,,,,,,,,,,
-E17A-V1,Nichia,NCSWE17A-V1,JP,2022,✔,,,3v,,,,,,,,,,,,,,✔,,,,,,-,,,,,,,,,,,,,,,
-Optisolis,Nichia,NF2W757G-F1,JP,2018,✔,,,3v,,,,,,,,koef3,,"500K,6000K",,,,,,,,,,,,,,,,,,,,,85mA,,,,
-Optisolis,Nichia,NF2L757G-F1,JP,2018,✔,,,3v,,,,0.150 A,0.200 A,,,koef3,,"3000K,3500K,4000K",,,,,,,,,,,,,,,,,120 °C,"typ. 20, max 27 ℃/W",495mW,,85mA,,, -40 – 100 °C, -40 – 100 °C
-Yuiji 5mm,Nichia,YJ-BC-F5-G01,JP,2016,✘,5mm led,,3v,2.7,3.1,,0.020 A,,0.02 A,0.06 A,,,"3200K,5600K",93,60,,,Domed,Round,,,,Cracked Ice,"30°,45°,60°",,,,,,,,,,,,,,
-Sophia 5mm,Sophia?,N/A,CN,,✘,5mm led,,3v,,,,0.020 A,,0.02 A,0.050 A,djozz,,"1900k,2300k,3400k,4500k,5800k",96,,,,Domed,Round,,,,Cracked Ice,60°,,,,,,,,,,,,,,
-RWN05-32K-C-EX,Custom,N/A,CN,,✘,5mm led,,3v,,,,0.120 A,0.120 A,0.80 A,0.120 A,djozz,,3200K,90,80,,,Domed,Round,,,,Cracked Ice,,,,,,,,,,,,,,,
-HL2X,Lumileds,Luxeon HL2X ,NL,2023,✔,3535,,3v,,,,2 A,2.5 A,3.6 A,,koef3,,"1800K,2200K,2700K,3000K,3500K,4000K,5000K,5700K,6500K","70,80,90","-40,0,50",,,Domed,Square,Single ,,,Dome Slice,120°,,,,,,135 °C,typ. 2.4 ℃/W,,,,3,, -40 – 135 °C, -40 – 135 °C
-Luxeon V,Lumileds,L1V1,NL,,,4040,,3v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-Luxeon V2,Lumileds,,NL,,,3535,,3v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-Luxeon MZ,Lumileds,,NL,,✘,,,6v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-YinDing 5050,LumenPioneer?,N/A,CN,,✔,5050,,3v,,,,,,,,djozz,,,,,,,Flat,Round,,,,,,,,,,,,,,,,,,,
-XHP35,Cree,XLAMP XHP35,US,,✘,3535,,12v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-XHP35.2 HD,Cree,XLAMP XHP35.2,US?,,✔,3535,,12v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-XHP35.2 HD,Cree,XLAMP XHP35.2,US?,,✔,3535,,6v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-XHP35.2 HD,Cree,XLAMP XHP35.2,US?,,✔,3535,,3v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-XHP35.2 HD Pro9,Cree,XLAMP XHP35.2 Pro9,US?,,✔,3535,,12v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-XHP35.2 Hi,Cree,XLAMP XHP35.2,US?,,✔,3535,,12v,,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-XHP35.2 Hi,Cree,XLAMP XHP35.2,US?,,✔,3535,,6v,,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-XHP35.2 Hi,Cree,XLAMP XHP35.2,US?,,✔,3535,,3v,,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-XHP35.2 Hi Pro9,Cree,XLAMP XHP35.2 Pro9,US?,,✔,3535,,12v,,,,,,,,,,,,,,,Domed,Square,,,,-,,,,,,,,,,,,,,,
-XHP50,Cree,XLAMP XHP50,US,,✘,5050,,"6v,12v",,,,,,,,,,,,,,,Domed,Square,,,,Dome Slice,,,,,,,,,,,,,,,
-XHP50.2 HD,Cree,XLAMP XHP50.2,US?,,✔,5050,,12v,,,,,,,,,,,,,,,,,,,,Dome Slice,,,,,,,,,,,,,,,
-XHP50.2 HD,Cree,XLAMP XHP50.2,US?,,✔,5050,,6v,,,,,,,,,,,,,,,,,,,,Dome Slice,,,,,,,,,,,,,,,
-XHP50.2 HD,Cree,XLAMP XHP50.2,US?,,✔,5050,,3v,,,,,,,,,,,,,,,,,,,,Dome Slice,,,,,,,,,,,,,,,
-XHP50.2 HI,Cree,XLAMP XHP50.2,US?,,✔,5050,,12v,,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-XHP50.2 HI,Cree,XLAMP XHP50.2,US?,,✔,5050,,6v,,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-XHP50.2 HI,Cree,XLAMP XHP50.2,US?,,✔,5050,,3v,,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-XHP50.3 HD,Cree,XLAMP XHP50.3,US?,,✔,,,12v,,,,,,,,,,,,,,,,,,,,Dome Slice,,,,,,,,,,,,,,,
-XHP50.3 HD,Cree,XLAMP XHP50.3,US?,,✔,,,6v,,,,,,,,,,,,,,,,,,,,Dome Slice,,,,,,,,,,,,,,,
-XHP50.3 HD,Cree,XLAMP XHP50.3,US?,,✔,,,3v,,,,,,,,,,,,,,,,,,,,Dome Slice,,,,,,,,,,,,,,,
-XHP50.3 HI,Cree,XLAMP XHP50.3,US?,,✔,,,12v,,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-XHP50.3 HI,Cree,XLAMP XHP50.3,US?,,✔,,,6v,,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-XHP50.3 HI,Cree,XLAMP XHP50.3,US?,,✔,,,3v,,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-XHP70,Cree,XLAMP XHP70,US,,✘,7070,,"6v,12v",,,,,,,,,,,,,,,Domed,Square,,,,Dome Slice,,,,,,,,,,,,,,,
-XHP70.2 HD,Cree,XLAMP XHP70.2,US?,,✔,,,12v,,,,,,,,,,,,,,,,,,,,Dome Slice,,,,,,,,,,,,,,,
-XHP70.2 HD,Cree,XLAMP XHP70.2,US?,,✔,,,6v,,,,,,,,,,,,,,,,,,,,Dome Slice,,,,,,,,,,,,,,,
-XHP70.2 HD,Cree,XLAMP XHP70.2,US?,,✔,,,3v,,,,,,,,,,,,,,,,,,,,Dome Slice,,,,,,,,,,,,,,,
-XHP70.2 Hi,Cree,XLAMP XHP70.2,US?,,✔,,,12v,,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-XHP70.2 Hi,Cree,XLAMP XHP70.2,US?,,✔,,,6v,,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-XHP70.2 Hi,Cree,XLAMP XHP70.2,US?,,✔,,,3v,,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-XHP70.3 HD,Cree,XLAMP XHP70.3,US?,,✔,7070,,12v,,,,,,,,,,,,,,,Domed,Square,,,,Dome Slice,,,,,,,,,,,,,,,
-XHP70.3 HD,Cree,XLAMP XHP70.3,US?,,✔,,,6v,,,,,,,,,,,,,,,,,,,,Dome Slice,,,,,,,,,,,,,,,
-XHP70.3 HD,Cree,XLAMP XHP70.3,US?,,✔,,,3v,,,,,,,,,,,,,,,,,,,,Dome Slice,,,,,,,,,,,,,,,
-XHP70.3 Hi,Cree,XLAMP XHP70.3,US?,,✔,,,12v,,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-XHP70.3 Hi,Cree,XLAMP XHP70.3,US?,,✔,,,6v,,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-XHP70.3 Hi,Cree,XLAMP XHP70.3,US?,,✔,,,3v,,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-XML,Cree,XLAMP XML,US,2013,✘,5050,,3v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-XML Color,Cree,XLAMP XML Color,US?,,✘,,,3v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-XML Color Gen 2 HD,Cree,XLAMP XML Color G2,US?,,✔,,,3v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-XML Color Gen 2 HI,Cree,XLAMP XML Color G2,US?,,✔,,,3v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-XML2,Cree,XLAMP XML2,US,,✔,5050,,3v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-XML3,Cree,XLAMP XML3,US?,,✔,5050,,3v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-XP-L HI,Cree,XLAMP XP-L HI,US,2014,✔,3535,,3v,,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-XP-L HD,Cree,XLAMP XP-L HD,US?,2014,✔,3535,,3v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-XP-L2,Cree,XLAMP XP-L2,US,,✔,3535,,3v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-XP-G,Cree,XLAMP XP-G,US,,✘,3535,,3v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-XP-G2,Cree,XLAMP XP-G2,US,2012,✔,3535,,3v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-XP-G3,Cree,XLAMP XP-G3,US?,2016,✔,3535,,3v,,,,,,,,,,"1800K,2000K,2700K,2850K,3000K,32000K,3500K,37000K,4000K,4500K,4750K,5000K,5700K,6000K,6500K,7000K",,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-XP-G4,Cree,XLAMP XP-G4,US?,,✔,3535,,3v,,,,,,,,koef3,,,,,,,Domed,Square,,Flip chip,,,,,,,,,,,,,,,,,
-XP-G4 HI,Cree,XLAMP XP-G4 HI,US?,,✔,3535,,3v,,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,,,
-XP-G4 Pro9,Cree,XLAMP XP-G4 Pro9,US?,,✔,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-XP-P,Cree,XLAMP XP-P,US?,,✔,3535,,3v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-XP-E,Cree,XLAMP XP-E,US,,✘,3535,,3v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-XP-E2,Cree,XLAMP XP-E2,US,2012,✔,3535,,3v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-XP-C,Cree,XLAMP XP-C,US,,✘,,,3v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-XT-E,Cree,XLAMP XT-E,US,,✔,3535,,3v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-MT-G,Cree,,US,,✘,,,"6v,9,16v",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-MT-G2,Cree,,US,2013,✘,,,"6v,9,16v",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-XR-C,Cree,,US,,✘,,,3v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-XFL05K ,Cree,,US,-,-,,7.0x7.0,6v,,,,,,,,,1,"5000K,5700K,6500K","70,80",,,,Domed,Square,Multi ,,,,140°,,,,✔,,150°C,,,,,,,,
-XFL08K ,Cree,,US,-,-,,10.0x10.0,6v,,,,,,,,,1,"5000K,5700K,6500K",70,,,,Domed,Square,Multi ,,,,150°,,,,✔,,150°C,,,,,,,,
-XFL10K ,Cree,,US,-,-,,10.0x10.0,6v,,,,,,,,,1,"5000K,5700K,6500K",70,,,,Domed,Square,Multi ,,,,150°,,,,✔,,150°C,,,,,,,,
-CSLNM1,Osram,CSLNM1.TG,DE,,✔,3030,,3v,2.75,3.5,,3 A,3.3,4 A,5.5 A,"koef3, djozz",1,,,,,,Flat,Square,Single ,,,-,,,,,,,,typ. 4.1 °C/W,,,,,,,
-CSLPM1,Osram,CSLPM1.TG,DE,,✔,3030,,3v,2.75,3.5,,3 A,3.3,,,"koef3, djozz",1,,,,,,Flat,Rectangle,Single ,,,-,,,,,,,,typ. 4.1 °C/W,,,,,,,
-CULNM1,Osram,,DE,,✘,4040,,3v,,,,,,,,,,,,,,,Flat,Square,Single ,,,-,,,,,,,,,,,,,,,
-CULPM1,Osram,,DE,,✔,4040,,3v,,,,,,,,,,,,,,,Flat,Rectangle,Single ,,,-,,,,,,,,,,,,,,,
-Oslon Square Gen2,Osram,GW CSSRM1.BM,DE,,✔,3030,,3v,,,,1.8 A,2 A,,,,,"2700K,3000K,3500K,4000K",95,,,,Domed,Square,,,,,120°,,,"typ. 192 lm @ 3000 K, 85 °C",,"typ. 98 lm/W @ 3000 K, 85 °C",135 °C,typ. 2.9 K / W,,,200mA,,480 sec, -40 – 125 °C, -40 – 125 °C
-Oslon Square Gen5,Osram,GW CSSRM3.CM,DE,,✔,3030,,3v,,,,1.8 A,2 A,,,,,"2700K,3000K,3500K,4000K,5000K,5700K,6500K",90,50,,,Domed,Square,,,,,120°,,,"typ. 245 lm @ 3000 K, 85 °C",,"typ. 124 lm @ 3000 K, 85 °C",135 °C,typ. 1.7 K / W,,,,,480 sec, -40 – 125 °C, -40 – 125 °C
-Oslon Square Gen5,Osram,GW CSSRM3.PM,DE,,✔,3030,,3v,,,,1.8 A,2 A,,,,,"2200K,2500k,2700K,3000K,3500K,4000K,4500k,5000K,5700K,6500K",70,-40,,,Domed,Square,,,,,120°,,,"typ. 357 lm @ 4000 K, 85 °C",,"typ. 182 lm/W @ 4000 K, 85 °C",135 °C,typ. 1.8 K / W,,,,,480 sec, -40 – 125 °C, -40 – 125 °C
-Osram P8,Osram,,DE,,✔,,,3v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-PUSTA1.PM,Osram,,DE,,✔,,,3v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-FFL350RD,Fireflylite,N/A,CN,,✔,3535,,3v,,,,,,,,,,,,,,✔,Flat,Round,,,,,,,,,,,,,,,,,,,
-FFL351A,Fireflylite,N/A,CN,,✔,3535,,3v,,,,,,,,,,,,,,✔,Domed,Round,,,,,,,,,,,,,,,,,,,
-FFL505A,Fireflylite,N/A,CN,,✔,3535,,3v,,,,,,,,,,,,,,✔,Flat,Round,,,,,,,,,,,,,,,,,,,
-GT-FC40,Getian,N/A,CN,,✔,3535,,12v,,,,,,,,,,,,,,,Flat,Square,,,,,,,,,,,,,,,,,,,
-Epileds 5050,??,N/A,CN,,✔,5050,,3v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,,,
-SFQ-43,San’an,N/A,CN,,✔,3535,,3v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-SFS80,San’an,N/A,CN,,✔,3535,,3v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-SFQ55,San’an ,N/A,CN,,✔,5050,,3v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-SFN60,San’an ,N/A,CN,,✔,5050,,3v,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-TN3535,LatticePower,TN3535,CN,,✔,3535,3.45x3.45,3v,2.7,3.1,,3 A,,,,koef3,,"2700K,3000K,3500K,4000K,5000K,5700K,6500K",90,70,,,Domed,Square,Single ,Flip chip,,,120°,,,,✔,,150°C,Typ. 3.0 ℃/W,,,,,, -40 – 125 °C, -40 – 105 °C
-LMP W5050SQ3,,N/A,CN,,✔,5050,,,,,,,,,,,,,,,,,Flat,Round,Single ,,,,,,,,,,,,,,,,,,
-Moonled 3535,Moonleds,MN-S3535,CN,,✔,3535,3.45x3.45,3v,,,,1 A,1.2 A,,,Link,,"2600K-2900K, 2900K-3200K,3200K-3800K,4200K-5200K,5200K-6000K,6000K-6500K",97,,,,Domed,Square,Single ,,,,120°,,,,,,125 °C,typ. 8 ℃/W,,50000,10mA,,, -40 – 100 °C, -40 – 100 °C
+Name,Manufacturer,Datasheet,Origin,Date,Status,Footprint,Size (mm),Class,Vf min,Vf Max,If Min,If Max,If Surge,If “Sweet spot”,If Tested Max,Tests,Discussion,CCT,RA,R9,R12,Rosy Bin,Lens,Shape,Die,Bond,Dimensions (WxH mm),De-dome Method,View Angle,Chip Area ,Light Emission Area,Luminous flux,Electrically isolated ,Luminous efficacy,Max. Temperature Tj,Thermal resistance,Pd ,Lifespan,Max Reverse Current,Max Reflow cycles,Heating Reflow time,Operating Temp,Storage Temp,
+SST-12 WxS,Luminus (https://www.luminus.com/),SST-12-WxS (https://download.luminus.com/datasheets/Luminus_SST-12-WxS_Datasheet.pdf),CN,2023 ,✔,3535,3.45x3.45,3v,,3.1,,1.5 A,3.6 A,2 A,3.2 A,koef3 (https://budgetlightforum.com/t/led-test-review-luminus-sst-12-wxs-specialty-white-5000-k-typ-65-cri/219049),,"5000K,5700K,6500K",65-70,,,,Domed,Round,Single ,,,,120°,2.64 mm²,1.2 mm2,,✔,"typ. 174 lm/W @ 350 mA, 85°C (6500K)",150°C,typ. 4.9 °C/W,,,,,, -40 – 100 °C, -40 – 100 °C,
+SST-12 WxH,Luminus (https://www.luminus.com/),SST-12-WxH (https://download.luminus.com/datasheets/Luminus_SST-12-WxH_Datasheet.pdf),CN,2023 ,✔,3535,3.45x3.45,3v,,2.9,,1.5 A,2.5 A,,,,,"2700K,3000K,3500K,4000K",>95,50,,,Domed,Round,Single ,,,,120°,,1.2 mm2,,✔,"typ. 113 lm/W @ 350 mA, 85°C (3000K)",150°C,typ. 4.9 °C/W,4.9 ,,,,, -40 – 100 °C, -40 – 100 °C,
+SST-12 WH Gen2,Luminus (https://www.luminus.com/),SST-12-WH Gen 2 (https://download.luminus.com/datasheets/Luminus_SST-12-WxH_Gen%202_Datasheet.pdf),CN,-,-,3535,,3v,,,,1.5 A,2.5 A,,,,,"2700K,3000K,3500K,4000K",>95,50,,,Domed,Round,Single ,,,,120°,2.0 mm²,2.0 mm²,,✔,,150°C,typ. 4.9 °C/W,5,,,,, -40 – 100 °C, -40 – 100 °C,
+SST-12 WS Gen2,Luminus (https://www.luminus.com/),SST-12-WS Gen 2 (https://download.luminus.com/datasheets/Luminus_SST-12-WxS_Gen%202_Datasheet.pdf),CN,-,-,3535,,3v,,,,2.4 A,3.6 A,,,,,"5000K,5700K,6500K",70,,,,Domed,Round,Single ,,,,120°,2.0 mm²,,,,,150°C,typ. 4.9 °C/W,"130°c 8.0w, 150°c 6w",,,,, -40 – 100 °C, -40 – 100 °C,
+SST-20 WxH,Luminus (https://www.luminus.com/),SST-20-WxH (https://download.luminus.com/datasheets/Luminus_SST-20-WxH_Datasheet.pdf),CN,2018,✔,3535,,3v,2.5,3.1,0.2,2 A,,5 A,6 A,maukka (https://budgetlightforum.com/t/luminus-sst-20-w-4000-k-cri95-color-and-output-test/52809),,"2700K,3000K,3500K,4000K",>95,50,,,Domed,Square,Single ,Wire,,Dome Slice,120°,2.0 mm²,,,,"typ. 130 lm/W @ 350 mA, 85°C (3000k)",115°C,typ. 1.6 °C/W,,,,,, -40 – 100 °C, -40 – 100 °C
+SST-20 WxS,Luminus (https://www.luminus.com/),SST-20-WxS (https://download.luminus.com/datasheets/Luminus_SST-20-WxS_Datasheet.pdf),CN,2018,✔,3535,,3v,,,,3 A,,5 A,6 A,maukka (https://budgetlightforum.com/t/luminus-sst-20-w-4000-k-cri95-color-and-output-test/52809),,"5000K,5700K,6500K","64,70",,,✔ rare,Domed,Square,Single ,Wire,,Dome Slice,120°,2.0 mm²,,,,"typ. 206 lm/W @ 350 mA, 85°C (6500k)",150°C,typ. 1.6 ° C/W
+SST-20 WH Gen2,Luminus (https://www.luminus.com/),SST-20-WH Gen 2 (https://download.luminus.com/datasheets/Luminus_SST-20-WH_Gen%202_Datasheet.pdf),CN,-,-,3535,,3v,,,,2 A,3 A,,,,,"2700K,3000K,3500K,4000K",95,50,,,Domed,Square,Single ,,,,120°,2.0 mm²,,,,,150°C,,7w,,,,, -40 – 100 °C, -40 – 100 °C
+SST-20 WS Gen2,Luminus (https://www.luminus.com/),SST-20-WS Gen 2 (https://download.luminus.com/datasheets/Luminus_SST-20-WS_Gen%202_Datasheet.pdf),CN,-,-,3535,,3v,,,,3 A,4 A,,,,,"5000K,5700K,6500K",70,,,,Domed,Square,Single ,,,,120°,2.0 mm²,,,,,150°C,,,,,,, -40 – 100 °C, -40 – 100 °C
+SST-70,Luminus (https://www.luminus.com/),SST-70X-W (https://download.luminus.com/datasheets/Luminus_SST-70X-W_Datasheet.pdf),CN,,,5050,,6v,,,,,,,,,,,,,,,Domed,Square
+SST-70,Luminus (https://www.luminus.com/),SST-70X-W (https://download.luminus.com/datasheets/Luminus_SST-70X-W_Datasheet.pdf),CN,,,5050,,12v,,,,,,,,,,,,,,,Domed,Square
+SST-25,Luminus (https://www.luminus.com/),SST-25-WES (https://download.luminus.com/datasheets/Luminus_SST-25-WES_Datasheet.pdf),CN,-,-,3535,,3v,,,,3.75 A,5 A,,,,,"5000K,5700K,6500 K",70,,,,Domed,Square,,,,,120°,,,,,,150°C,typ. 1.2 ° C/W,13w,,,,, -40 – 100 °C, -40 – 100 °C
+SFT-20,Luminus (https://www.luminus.com/),N/A,CN,-,-,3535,,3v,,,,1.8 A,,2 A,,,,,,,,,Flat,Square
+SFT-40 WxS,Luminus (https://www.luminus.com/),SFT-40-WxS (https://download.luminus.com/datasheets/Luminus_SFT-40-WxS_Datasheet.pdf),CN,,✔,5050,,3v,,,,8 A,,,,,,,,,,,Flat,Square,,,,-
+SFT-40 WxH,Luminus (https://www.luminus.com/),SFT-40-WxH (https://download.luminus.com/datasheets/Luminus_SFT-40-WxH_Datasheet.pdf),CN,,✔,5050,,3v,,,,4 A,,,,,,,,,,,Flat,Square,,,,-
+SFT-70 WxS,Luminus (https://www.luminus.com/),SFT-70X-WxS (https://download.luminus.com/datasheets/Luminus_SFT-70X-WxS_Datasheet.pdf),CN,,✔,5050,,6v,,,,7A,,,,koef3 (https://budgetlightforum.com/t/led-test-review-luminus-sft-70-x-specialty-white-6500-k-typ-70-cri/219598),,,,,,✔ rare,,,,,,-
+SFT-70 WxS,Luminus (https://www.luminus.com/),SFT-70X-WxS (https://download.luminus.com/datasheets/Luminus_SFT-70X-WxS_Datasheet.pdf),CN,,✔,5050,,12v,,,,3.5A,,,,,,,,,,,,,,,,-
+SFT-70 WxH,Luminus (https://www.luminus.com/),SFT-70X-WxH,CN,,✔,5050,,6v,,,,7A,,,,koef3 (https://budgetlightforum.com/t/led-test-short-review-luminus-sft-70-3000-k-95-cri/224248/1),,,,,,,,,,,,-
+SFT-70 WxH,Luminus (https://www.luminus.com/),SFT-70X-WxH,CN,,✔,5050,,12v,,,,3.5A,,,,koef3 (https://budgetlightforum.com/t/led-test-short-review-luminus-sft-70-3000-k-95-cri/224248/1),,,,,,,,,,,,-
+SBT-90.2,Luminus (https://www.luminus.com/),SBT-90-WxS Gen 2 (https://download.luminus.com/datasheets/Luminus_SBT-90-Gen2_Datasheet.pdf),CN,,✔,9090,,3v,,,,18 A,,,,djozz (https://budgetlightforum.com/t/luminus-sbt-90-gen2-5700k-tested-sbt-90-wds-f72-sa600-sa-h4-from-neal/60686),,"5700K,6500K",70,,,,"Flat,Window",Square,,,,-,,,,,,,150°C
+LH351A,Samsung (https://led.samsung.com/),LH351A (https://d25vv4z8gtre3w.cloudfront.net/fajlcsatolas/LH351A_data_sheet_rev5_LED-SMD%203535%20W%20tv.0-0.pdf),KR,2011,✘,3535,,3v,,,,1.5 A,,,,,,"2700K,3500K,3000K,4000K,5000K,5700K,6500,7500K","68,70,80,90",,,,Domed,Square,,,,,125°,,,,,,150°C,"typ. 4, max 6  ℃/W ",,,,2,, -40 – 85 °C
+LH351B,Samsung (https://led.samsung.com/),LH351B (https://download.led.samsung.com/led/file/resource/2023/11/Data_Sheet_LH351B_Rev.27.2_231101_10130104021303.pdf),KR,,✘,3535,,3v,,,,1.5 A,,,,,,"2200K,2700K,3000K,3500K,4000K,5000K,5700K,6500K ","70,80,90",,,,Domed,Square,,,,,,,,177 lm @ 350 mA ,,typ. 188 lm/W @ 350 mA
+LH351C,Samsung (https://led.samsung.com/),LH351C (https://download.led.samsung.com/led/file/resource/2023/11/Data_Sheet_LH351C_Rev.13.0a.pdf),KR,,✘,3535,,3v,,,,2 A,,,,,,"2200K,2700K,3000K,3500K,4000K,5000K,5700K,6500K","70,80,90",,,,Domed,Square,,,,,,,,351 lm @ 700 Ma,,typ. 178 lm/W @ 700 Ma
+LH351D,Samsung (https://led.samsung.com/),LH351D (https://download.led.samsung.com/led/file/resource/2022/05/Data_Sheet_LH351D_Rev.10.0a.pdf),KR,2017,✔,3535,,3v,,,,3 A,,4 A,,"Texas Ace, maukka",,"2700K,3000K,3500K,4000K,5000K,5700K,6500K","70,80,90",,,,Domed,Square,,,,Dome Slice
+119C,Nichia (https://www.nichia.co.jp/en/),NVSW119CT (https://led-ld.nichia.co.jp/api/data/spec/led/NVSW119CT-E(3562H)Rnn%20R70%20R8000%20R9050.pdf),JP,2016,✘,,,3v,,,,,,,,,1 (https://budgetlightforum.com/t/nichia-119c-219c/33023?page=2)
+119D,Nichia (https://www.nichia.co.jp/en/),N/A,JP,,✘,,,3v,,,,,,3 A,3.5 A,djozz (https://budgetlightforum.com/t/nichia-119d-and-219f-tested/57493),,,,,,,Domed,Square
+119F,Nichia (https://www.nichia.co.jp/en/),NVSW119FT-E (https://led-ld.nichia.co.jp/api/data/spec/led/NVSW119FT-E(5636D)Rnn%20R70.pdf),JP,2019,✔,,,3v,,,,,
+119F-V1,Nichia (https://www.nichia.co.jp/en/),NVSW119F-V1 (https://led-ld.nichia.co.jp/api/data/spec/led/NVSW119FT-V1-E(5981B)R8000%20R9050.pdf),JP,2020,✔,3535,3.5x3.5,3v,,,,,,,,,,,,,,,,,,,3.1 x 2.3
+144AM,Nichia (https://www.nichia.co.jp/en/),NV4L144AM (https://led-ld.nichia.co.jp/api/data/spec/led/NV4L144AMT-E(4297D)R70%20R8000%20R9050.pdf),JP,2017,✔,,5.0x5.0,6v,,,,3 A,4 A,,,,,,"70,80,90","0,50",,,,,,,4.6 x 3.15,,,,,,,,150°C,"typ. 1.2, max 2.3 °C/W",19.8w,,85mA,,, -40 – 100 °C, -40 – 100 °C
+219A,Nichia (https://www.nichia.co.jp/en/),NVSL219AT-H1 (http://datasheet.elcodis.com/pdf2/81/97/819781/nvsl219a-h1.pdf),JP,2012,✘,3535,,3v,,,,1.5 A,,2.4 A,3.4 A,koef3 (https://budgetlightforum.com/t/led-test-review-nichia-nvsl219at-h1-b10-sw45-4500-k-min-85-cri-the-first-of-its-kind/223311),,"2700K,3000K,3500K,4000K,4500K",85,70,,,Domed,Square,Single ,Flip chip,,,,,,,,,150°C,"typ. 7, max 12 ℃/W",,,85mA,,, -40 – 100 °C, -40 – 100 °C
+219B,Nichia (https://www.nichia.co.jp/en/),NVSW219BT (https://archive.org/details/nichia-219b/Nichia%20219BT%20NCSW219BT-E%282785D%29/),JP,2012,✘,3535,,3v,,,,1.5 A,,3 A,4 A,,,"2700K,3000K,3500K,4000K,4500K",90,80,,✔,Domed,Square,,,,,,,,,,,150°C,,,,,2
+219B-V1,Nichia (https://www.nichia.co.jp/en/),NVSA219BT-V1 (https://led-ld.nichia.co.jp/api/data/spec/led/NVSA219BT-V1-E(3854B).pdf),JP,2014?,✔,3535,,3v,,,,1.5 A,,3 A,4 A,djozz (https://budgetlightforum.com/t/emitter-test-nichia-219b-v1-4000k-93cri/37180),,"2700K,3000K,3500K,4000K,5000K,5700K",90,80,,✔,Domed,Square,,,,,,,,,,,150°C,,,,85mA,2,, -40 – 100 °C, -40 – 100 °C
+219C,Nichia (https://www.nichia.co.jp/en/),NVSL219CT (https://led-ld.nichia.co.jp/api/data/spec/led/NVSL219CT-E(3484H)R70%20R8000%20R9050.pdf),JP,2016,✘,3535,,3v,,,,,,6 A,,Texas Ace (https://budgetlightforum.com/t/nichia-219c-d260-9050-90-cri-emitter-output-test-by-texas-ace/43426),,,90,50,,,Domed,Square
+219C-v2,Nichia (https://www.nichia.co.jp/en/),NVSW219C-V2 (https://led-ld.nichia.co.jp/api/data/spec/led/NVSW219CT-V2-E(6832D)R70%20R8000%20R9050.pdf),JP,-,-,3535,,3v,,,,,,,,,,,,,,,Domed,Square
+219D,Nichia (https://www.nichia.co.jp/en/),NVSW219DT (https://www.ledrise.eu/amfile/file/download/file/7716/product/7412/),JP,,✘,3535,3.5x3.5,3v,,,,,,,,,,,,,,,Domed,Square
+219F,Nichia (https://www.nichia.co.jp/en/),N/A,JP,2019,✔,3535,,3v,,,,,,,,djozz (https://budgetlightforum.com/t/nichia-119d-and-219f-tested/57493),
+219F-V1,Nichia (https://www.nichia.co.jp/en/),NVSW219F-V1 (https://led-ld.nichia.co.jp/api/data/spec/led/NVSW219FT-V1-E(5999A)R8000%20R9050.pdf),JP,2020,✔,3535,,3v
+219F-V2,Nichia (https://www.nichia.co.jp/en/),NVSW219F-V2 (https://led-ld.nichia.co.jp/api/data/spec/led/NVSW219FT-V2-E(6646D)R70%20R8000%20R9050%20R9080.pdf),JP,2022,✔,3535,,3v,,,,,,,,,,,,,,,Domed,Square
+229A,Nichia (https://www.nichia.co.jp/en/),N/A,JP,,✘
+319A,Nichia (https://www.nichia.co.jp/en/),NVSW319A (https://led-ld.nichia.co.jp/api/data/spec/led/NVSW319AT-E(4487C)R70%20R8000.pdf),JP,,✘,3535,,3v,,,,,,,,,,,,,,,Domed,Hexagonal
+319B,Nichia (https://www.nichia.co.jp/en/),NVSW319B (https://led-ld.nichia.co.jp/api/data/spec/led/NVSW319BT-E(5472D)Rnn%20R70%20R8000.pdf),JP,2019,✔,3535,,3v
+519A,Nichia (https://www.nichia.co.jp/en/),NVSW519A (https://led-ld.nichia.co.jp/api/data/spec/led/NVSW519AT-E(6102D)R70%20R8000%20R9080.pdf),JP,2020,✔,3535,,3v
+519A-V1,Nichia (https://www.nichia.co.jp/en/),NVSW519AT-E (https://led-ld.nichia.co.jp/api/data/spec/led/NVSW519AT-E(6102D)R70%20R8000%20R9080.pdf),JP,2022,✔,3535,3.5x3.5,3v,,,,2.2 A,,5 A,7.6 A,koef3 (https://budgetlightforum.com/t/led-test-review-nichia-nvsw519a-sm503-r9080-519a-v1-test-finally-here-good-tint-and-beam-quality/223258),,"1800K,2000K,2200K,2500K,2700K,3000K,3500K,4000K,5000K,5700K","70,80,90","0,80",,✔,Domed,Square,Single ,Flip chip,,Youtube (https://www.youtube.com/watch?v=BX-pGT8cu4c),?,,,,,,150°C,"typ. 2, max 3.0 ℃/W",7.04w,,85mA,,, -40 – 105 °C, -40 – 105 °C
+719A,Nichia (https://www.nichia.co.jp/en/),NVSW719ACT (https://led-ld.nichia.co.jp/api/data/spec/led/NVSW719ACT-E(6835A)R9050.pdf),JP,2023,✔,3535,,6v,,,,,,,,djozz (https://budgetlightforum.com/t/nichia-719a-5000k-r9050-tested/218061),,"2700K,3000K,4000K,5000K",90,50,,,Domed,Square,,,,,120°
+B35A,Nichia (https://www.nichia.co.jp/en/),,JP,,
+E21A,Nichia (https://www.nichia.co.jp/en/),NVSWE21A (https://led-ld.nichia.co.jp/api/data/spec/led/NVSWE21AT-E(3822I)R70%20R8000%20R9050%20R9080.pdf),JP,,✘,,,3v,,,,,,,,,,,,,,✔,Flat,Square,,,,-
+E21A-V1,Nichia (https://www.nichia.co.jp/en/),NVSWE21A-V1 (https://led-ld.nichia.co.jp/api/data/spec/led/NVSWE21AT-V1-E(6547C)R70%20R8000%20R9050%20R9080.pdf),JP,2022,✔,,,3v,,,,,,,,,,,,,,✔,,,,,,-
+E17A,Nichia (https://www.nichia.co.jp/en/),NCSLE17A (https://led-ld.nichia.co.jp/api/data/spec/led/NCSLE17AT-E(3689O)R70%20R8000%20R9050%20R9080.pdf),JP,2021,✔,,,3v,,,,,,,,,,,,,,✔,Flat,Square,,,,-
+E17A-V1,Nichia (https://www.nichia.co.jp/en/),NCSWE17A-V1 (https://led-ld.nichia.co.jp/api/data/spec/led/NCSWE17AT-V1-E(6544B)R70%20R8000%20R9050%20R9080.pdf),JP,2022,✔,,,3v,,,,,,,,,,,,,,✔,,,,,,-
+Optisolis,Nichia (https://www.nichia.co.jp/en/),NF2W757G-F1 (https://led-ld.nichia.co.jp/api/data/spec/led/NF2W757GT-F1-E(5056)Rfa00%20Rfc00.pdf),JP,2018,✔,,,3v,,,,,,,,koef3 (https://budgetlightforum.com/t/led-test-review-nichia-optisolis-3000-5000-k-ultra-high-light-quality-even-with-high-performance-in-mid-power-class/51872),,"500K,6000K",,,,,,,,,,,,,,,,,,,,,85mA
+Optisolis,Nichia (https://www.nichia.co.jp/en/),NF2L757G-F1 (https://led-ld.nichia.co.jp/api/data/spec/led/NF2L757GT-F1-E(5053)Rfe00%20Rff00%20Rfg00%20Rfh00.pdf),JP,2018,✔,,,3v,,,,0.150 A,0.200 A,,,koef3 (https://budgetlightforum.com/t/led-test-review-nichia-optisolis-3000-5000-k-ultra-high-light-quality-even-with-high-performance-in-mid-power-class/51872),,"3000K,3500K,4000K",,,,,,,,,,,,,,,,,120 °C,"typ. 20, max 27 ℃/W",495mW,,85mA,,, -40 – 100 °C, -40 – 100 °C
+Yuiji 5mm,Nichia (https://www.nichia.co.jp/en/),YJ-BC-F5-G01 (https://www.ledsales.com.au/pdf/YJWJ000-0.0.0_YJ-BC-F5-G01.pdf),JP,2016,✘,5mm led,,3v,2.7,3.1,,0.020 A,,0.02 A,0.06 A,,,"3200K,5600K",93,60,,,Domed,Round,,,,Cracked Ice (https://www.bigclive.com/ice.htm),"30°,45°,60°"
+Sophia 5mm,Sophia? (http://www.sophialighting.com/),N/A,CN,,✘,5mm led,,3v,,,,0.020 A,,0.02 A,0.050 A,djozz (https://budgetlightforum.com/t/1900k-edition-is-in-wts-1900k-5800k-5mm-led-95-cri/58510/197),,"1900k,2300k,3400k,4500k,5800k",96,,,,Domed,Round,,,,Cracked Ice (https://www.bigclive.com/ice.htm),60°
+RWN05-32K-C-EX,Custom (https://budgetlightforum.com/t/1900k-edition-is-in-wts-1900k-5800k-5mm-led-95-cri/58510),N/A,CN,,✘,5mm led,,3v,,,,0.120 A,0.120 A,0.80 A,0.120 A,djozz (https://budgetlightforum.com/t/1900k-edition-is-in-wts-1900k-5800k-5mm-led-95-cri/58510/197),,3200K,90,80,,,Domed,Round,,,,Cracked Ice (https://www.bigclive.com/ice.htm)
+HL2X,Lumileds (https://lumileds.com/),Luxeon HL2X  (https://lumileds.com/DS288-LUXEON-HL2X-Datasheet),NL,2023,✔,3535,,3v,,,,2 A,2.5 A,3.6 A,,koef3 (https://budgetlightforum.com/t/led-test-review-lumileds-hl2x-1800-5700-k-typ-80-90-cri-high-power-candle-light-led/219828),,"1800K,2200K,2700K,3000K,3500K,4000K,5000K,5700K,6500K","70,80,90","-40,0,50",,,Domed,Square,Single ,,,Dome Slice,120°,,,,,,135 °C,typ. 2.4 ℃/W,,,,3,, -40 – 135 °C, -40 – 135 °C
+Luxeon V,Lumileds (https://lumileds.com/),L1V1 (https://otmm.lumileds.com/adaptivemedia/c58703c86bd8813f5effd4d092c740ecd90ca057),NL,,,4040,,3v,,,,,,,,,,,,,,,Domed,Square
+Luxeon V2,Lumileds (https://lumileds.com/),,NL,,,3535,,3v,,,,,,,,,,,,,,,Domed,Square
+Luxeon MZ,Lumileds (https://lumileds.com/),,NL,,✘,,,6v
+YinDing 5050,LumenPioneer? (https://en.lumenpioneer.com/),N/A,CN,,✔,5050,,3v,,,,,,,,djozz (https://budgetlightforum.com/t/yinding-5050-30w-round-die-domeless-led-tested/68542),,,,,,,Flat,Round
+XHP35,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP35 (https://archive.org/details/cree-xhp-v1/Cree_XHP35_R1A/),US,,✘,3535,,12v,,,,,,,,,,,,,,,Domed,Square
+XHP35.2 HD,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP35.2 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP35.2.pdf),US?,,✔,3535,,12v
+XHP35.2 HD,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP35.2 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP35.2.pdf),US?,,✔,3535,,6v
+XHP35.2 HD,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP35.2 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP35.2.pdf),US?,,✔,3535,,3v
+XHP35.2 HD Pro9,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP35.2 Pro9 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP35.2-Pro9.pdf),US?,,✔,3535,,12v
+XHP35.2 Hi,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP35.2 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP35.2.pdf),US?,,✔,3535,,12v,,,,,,,,,,,,,,,,,,,,-
+XHP35.2 Hi,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP35.2 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP35.2.pdf),US?,,✔,3535,,6v,,,,,,,,,,,,,,,,,,,,-
+XHP35.2 Hi,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP35.2 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP35.2.pdf),US?,,✔,3535,,3v,,,,,,,,,,,,,,,,,,,,-
+XHP35.2 Hi Pro9,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP35.2 Pro9 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP35.2-Pro9.pdf),US?,,✔,3535,,12v,,,,,,,,,,,,,,,Domed,Square,,,,-
+XHP50,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP50 (https://archive.org/details/cree-xhp-v1/Cree_XHP50_R1N/),US,,✘,5050,,"6v,12v",,,,,,,,,,,,,,,Domed,Square,,,,Dome Slice
+XHP50.2 HD,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP50.2 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.2.pdf),US?,,✔,5050,,12v,,,,,,,,,,,,,,,,,,,,Dome Slice
+XHP50.2 HD,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP50.2 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.2.pdf),US?,,✔,5050,,6v,,,,,,,,,,,,,,,,,,,,Dome Slice
+XHP50.2 HD,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP50.2 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.2.pdf),US?,,✔,5050,,3v,,,,,,,,,,,,,,,,,,,,Dome Slice
+XHP50.2 HI,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP50.2 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.2.pdf),US?,,✔,5050,,12v,,,,,,,,,,,,,,,,,,,,-
+XHP50.2 HI,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP50.2 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.2.pdf),US?,,✔,5050,,6v,,,,,,,,,,,,,,,,,,,,-
+XHP50.2 HI,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP50.2 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.2.pdf),US?,,✔,5050,,3v,,,,,,,,,,,,,,,,,,,,-
+XHP50.3 HD,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP50.3 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf),US?,,✔,,,12v,,,,,,,,,,,,,,,,,,,,Dome Slice
+XHP50.3 HD,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP50.3 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf),US?,,✔,,,6v,,,,,,,,,,,,,,,,,,,,Dome Slice
+XHP50.3 HD,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP50.3 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf),US?,,✔,,,3v,,,,,,,,,,,,,,,,,,,,Dome Slice
+XHP50.3 HI,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP50.3 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf),US?,,✔,,,12v,,,,,,,,,,,,,,,,,,,,-
+XHP50.3 HI,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP50.3 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf),US?,,✔,,,6v,,,,,,,,,,,,,,,,,,,,-
+XHP50.3 HI,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP50.3 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP50.3.pdf),US?,,✔,,,3v,,,,,,,,,,,,,,,,,,,,-
+XHP70,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP70 (https://archive.org/details/cree-xhp-v1/Cree_XHP70_R1M),US,,✘,7070,,"6v,12v",,,,,,,,,,,,,,,Domed,Square,,,,Dome Slice
+XHP70.2 HD,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP70.2 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP70.2.pdf),US?,,✔,,,12v,,,,,,,,,,,,,,,,,,,,Dome Slice
+XHP70.2 HD,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP70.2 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP70.2.pdf),US?,,✔,,,6v,,,,,,,,,,,,,,,,,,,,Dome Slice
+XHP70.2 HD,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP70.2 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP70.2.pdf),US?,,✔,,,3v,,,,,,,,,,,,,,,,,,,,Dome Slice
+XHP70.2 Hi,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP70.2 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP70.2.pdf),US?,,✔,,,12v,,,,,,,,,,,,,,,,,,,,-
+XHP70.2 Hi,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP70.2 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP70.2.pdf),US?,,✔,,,6v,,,,,,,,,,,,,,,,,,,,-
+XHP70.2 Hi,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP70.2 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP70.2.pdf),US?,,✔,,,3v,,,,,,,,,,,,,,,,,,,,-
+XHP70.3 HD,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP70.3 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP70.3.pdf),US?,,✔,7070,,12v,,,,,,,,,,,,,,,Domed,Square,,,,Dome Slice
+XHP70.3 HD,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP70.3 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP70.3.pdf),US?,,✔,,,6v,,,,,,,,,,,,,,,,,,,,Dome Slice
+XHP70.3 HD,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP70.3 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP70.3.pdf),US?,,✔,,,3v,,,,,,,,,,,,,,,,,,,,Dome Slice
+XHP70.3 Hi,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP70.3 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP70.3.pdf),US?,,✔,,,12v,,,,,,,,,,,,,,,,,,,,-
+XHP70.3 Hi,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP70.3 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP70.3.pdf),US?,,✔,,,6v,,,,,,,,,,,,,,,,,,,,-
+XHP70.3 Hi,Cree (https://www.cree-led.com/products/leds/),XLAMP XHP70.3 (https://downloads.cree-led.com/files/ds/x/XLamp-XHP70.3.pdf),US?,,✔,,,3v,,,,,,,,,,,,,,,,,,,,-
+XML,Cree (https://www.cree-led.com/products/leds/),XLAMP XML,US,2013,✘,5050,,3v,,,,,,,,,,,,,,,Domed,Square
+XML Color,Cree (https://www.cree-led.com/products/leds/),XLAMP XML Color,US?,,✘,,,3v
+XML Color Gen 2 HD,Cree (https://www.cree-led.com/products/leds/),XLAMP XML Color G2 (https://downloads.cree-led.com/files/ds/x/XLamp-XMLDCL.pdf),US?,,✔,,,3v
+XML Color Gen 2 HI,Cree (https://www.cree-led.com/products/leds/),XLAMP XML Color G2 (https://downloads.cree-led.com/files/ds/x/XLamp-XMLDCL.pdf),US?,,✔,,,3v
+XML2,Cree (https://www.cree-led.com/products/leds/),XLAMP XML2 (https://downloads.cree-led.com/files/ds/x/XLamp-XML2.pdf),US,,✔,5050,,3v,,,,,,,,,,,,,,,Domed,Square
+XML3,Cree (https://www.cree-led.com/products/leds/),XLAMP XML3 (https://downloads.cree-led.com/files/ds/x/Xlamp-XML3.pdf),US?,,✔,5050,,3v,,,,,,,,,,,,,,,Domed,Square
+XP-L HI,Cree (https://www.cree-led.com/products/leds/),XLAMP XP-L HI (https://downloads.cree-led.com/files/ds/x/XLamp-XPL.pdf),US,2014,✔,3535,,3v,,,,,,,,,,,,,,,,,,,,-
+XP-L HD,Cree (https://www.cree-led.com/products/leds/),XLAMP XP-L HD (https://assets.cree-led.com/a/ds/x/XLamp-XPL.pdf),US?,2014,✔,3535,,3v
+XP-L2,Cree (https://www.cree-led.com/products/leds/),XLAMP XP-L2 (https://downloads.cree-led.com/files/ds/x/XLamp-XPL2.pdf),US,,✔,3535,,3v
+XP-G,Cree (https://www.cree-led.com/products/leds/),XLAMP XP-G,US,,✘,3535,,3v,,,,,,,,,,,,,,,Domed,Square
+XP-G2,Cree (https://www.cree-led.com/products/leds/),XLAMP XP-G2 (https://downloads.cree-led.com/files/ds/x/XLamp-XPG2.pdf),US,2012,✔,3535,,3v,,,,,,,,,,,,,,,Domed,Square
+XP-G3,Cree (https://www.cree-led.com/products/leds/),XLAMP XP-G3 (https://downloads.cree-led.com/files/ds/x/XLamp-XPG3-Photophyll.pdf),US?,2016,✔,3535,,3v,,,,,,,,,,"1800K,2000K,2700K,2850K,3000K,32000K,3500K,37000K,4000K,4500K,4750K,5000K,5700K,6000K,6500K,7000K",,,,,Domed,Square
+XP-G4,Cree (https://www.cree-led.com/products/leds/),XLAMP XP-G4 (https://downloads.cree-led.com/files/ds/x/XLamp-XPG4.pdf),US?,,✔,3535,,3v,,,,,,,,koef3 (https://budgetlightforum.com/t/led-test-review-cree-xp-g4-b4-2b-5700-k-min-90-cri-r9-min-50/222822),,,,,,,Domed,Square,,Flip chip
+XP-G4 HI,Cree (https://www.cree-led.com/products/leds/),XLAMP XP-G4 HI (https://downloads.cree-led.com/files/ds/x/XLamp-XPG4.pdf),US?,,✔,3535,,3v,,,,,,,,,,,,,,,,,,,,-
+XP-G4 Pro9,Cree (https://www.cree-led.com/products/leds/),XLAMP XP-G4 Pro9 (https://assets.cree-led.com/a/ds/x/XLamp-XPG4-Pro9.pdf),US?,,✔
+XP-P,Cree (https://www.cree-led.com/products/leds/),XLAMP XP-P (https://downloads.cree-led.com/files/ds/x/XLamp-XPP.pdf),US?,,✔,3535,,3v,,,,,,,,,,,,,,,Domed,Square
+XP-E,Cree (https://www.cree-led.com/products/leds/),XLAMP XP-E,US,,✘,3535,,3v,,,,,,,,,,,,,,,Domed,Square
+XP-E2,Cree (https://www.cree-led.com/products/leds/),XLAMP XP-E2 (https://downloads.cree-led.com/files/ds/x/XLamp-XPE2.pdf),US,2012,✔,3535,,3v,,,,,,,,,,,,,,,Domed,Square
+XP-C,Cree (https://www.cree-led.com/products/leds/),XLAMP XP-C,US,,✘,,,3v
+XT-E,Cree (https://www.cree-led.com/products/leds/),XLAMP XT-E (https://assets.cree-led.com/a/ds/x/XLamp-XTE.pdf),US,,✔,3535,,3v,,,,,,,,,,,,,,,Domed,Square
+MT-G,Cree (https://www.cree-led.com/products/leds/),,US,,✘,,,"6v,9,16v"
+MT-G2,Cree (https://www.cree-led.com/products/leds/),,US,2013,✘,,,"6v,9,16v"
+XR-C,Cree (https://www.cree-led.com/products/leds/),,US,,✘,,,3v
+XFL05K ,Cree (https://www.cree-led.com/products/leds/),,US,-,-,,7.0x7.0,6v,,,,,,,,,1 (https://budgetlightforum.com/t/new-cree-xf-l-torch-leds/224003),"5000K,5700K,6500K","70,80",,,,Domed,Square,Multi ,,,,140°,,,,✔,,150°C
+XFL08K ,Cree (https://www.cree-led.com/products/leds/),,US,-,-,,10.0x10.0,6v,,,,,,,,,1 (https://budgetlightforum.com/t/new-cree-xf-l-torch-leds/224003),"5000K,5700K,6500K",70,,,,Domed,Square,Multi ,,,,150°,,,,✔,,150°C
+XFL10K ,Cree (https://www.cree-led.com/products/leds/),,US,-,-,,10.0x10.0,6v,,,,,,,,,1 (https://budgetlightforum.com/t/new-cree-xf-l-torch-leds/224003),"5000K,5700K,6500K",70,,,,Domed,Square,Multi ,,,,150°,,,,✔,,150°C
+CSLNM1,Osram (https://ams-osram.com/search?productSearch=true&filter_products=white-leds),CSLNM1.TG (https://dammedia.osram.info/media/resource/hires/osram-dam-5515672/KW%20CSLNM1.TG_EN.pdf),DE,,✔,3030,,3v,2.75,3.5,,3 A,3.3,4 A,5.5 A,"koef3, djozz",1 (https://budgetlightforum.com/t/osram-cslnm1-tg-culnm1-tg-1mm-cslpm1-tg-culpm1-tg-2mm/53735),,,,,,Flat,Square,Single ,,,-,,,,,,,,typ. 4.1 °C/W
+CSLPM1,Osram (https://ams-osram.com/search?productSearch=true&filter_products=white-leds),CSLPM1.TG (https://dammedia.osram.info/media/resource/hires/osram-dam-5515674/KW%20CSLPM1.TG_EN.pdf),DE,,✔,3030,,3v,2.75,3.5,,3 A,3.3,,,"koef3, djozz",1 (https://budgetlightforum.com/t/osram-cslnm1-tg-culnm1-tg-1mm-cslpm1-tg-culpm1-tg-2mm/53735),,,,,,Flat,Rectangle,Single ,,,-,,,,,,,,typ. 4.1 °C/W
+CULNM1,Osram (https://ams-osram.com/search?productSearch=true&filter_products=white-leds),,DE,,✘,4040,,3v,,,,,,,,,,,,,,,Flat,Square,Single ,,,-
+CULPM1,Osram (https://ams-osram.com/search?productSearch=true&filter_products=white-leds),,DE,,✔,4040,,3v,,,,,,,,,,,,,,,Flat,Rectangle,Single ,,,-
+Oslon Square Gen2,Osram (https://ams-osram.com/search?productSearch=true&filter_products=white-leds),GW CSSRM1.BM (https://look.ams-osram.com/m/64ec1553c36cf9ee/original/GW-CSSRM1-BM.pdf),DE,,✔,3030,,3v,,,,1.8 A,2 A,,,,,"2700K,3000K,3500K,4000K",95,,,,Domed,Square,,,,,120°,,,"typ. 192 lm @ 3000 K, 85 °C",,"typ. 98 lm/W @ 3000 K, 85 °C",135 °C,typ. 2.9 K / W,,,200mA,,480 sec, -40 – 125 °C, -40 – 125 °C
+Oslon Square Gen5,Osram (https://ams-osram.com/search?productSearch=true&filter_products=white-leds),GW CSSRM3.CM (https://look.ams-osram.com/m/117975274b2041d4/original/GW-CSSRM3-CM.pdf),DE,,✔,3030,,3v,,,,1.8 A,2 A,,,,,"2700K,3000K,3500K,4000K,5000K,5700K,6500K",90,50,,,Domed,Square,,,,,120°,,,"typ. 245 lm @ 3000 K, 85 °C",,"typ. 124 lm @ 3000 K, 85 °C",135 °C,typ. 1.7 K / W,,,,,480 sec, -40 – 125 °C, -40 – 125 °C
+Oslon Square Gen5,Osram (https://ams-osram.com/search?productSearch=true&filter_products=white-leds),GW CSSRM3.PM (https://look.ams-osram.com/m/178495cd104a0543/original/GW-CSSRM3-PM.pdf),DE,,✔,3030,,3v,,,,1.8 A,2 A,,,,,"2200K,2500k,2700K,3000K,3500K,4000K,4500k,5000K,5700K,6500K",70,-40,,,Domed,Square,,,,,120°,,,"typ. 357 lm @ 4000 K, 85 °C",,"typ. 182 lm/W @ 4000 K, 85 °C",135 °C,typ. 1.8 K / W,,,,,480 sec, -40 – 125 °C, -40 – 125 °C
+Osram P8,Osram (https://ams-osram.com/search?productSearch=true&filter_products=white-leds),,DE,,✔,,,3v,,,,,,,,,,,,,,,Domed,Square,,,,,,,,,,,,,,,,,
+PUSTA1.PM,Osram (https://ams-osram.com/search?productSearch=true&filter_products=white-leds),,DE,,✔,,,3v,,,,,,,,,,,,,,,Domed,Square
+FFL350RD,Fireflylite (https://www.firefly-outdoor.com/collections/emitter-and-battery),N/A,CN,,✔,3535,,3v,,,,,,,,,,,,,,✔,Flat,Round
+FFL351A,Fireflylite (https://www.firefly-outdoor.com/collections/emitter-and-battery),N/A,CN,,✔,3535,,3v,,,,,,,,,,,,,,✔,Domed,Round
+FFL505A,Fireflylite (https://www.firefly-outdoor.com/collections/emitter-and-battery),N/A,CN,,✔,3535,,3v,,,,,,,,,,,,,,✔,Flat,Round
+GT-FC40,Getian (https://www.getiangroup.com/),N/A,CN,,✔,3535,,12v,,,,,,,,,,,,,,,Flat,Square
+Epileds 5050,??,N/A,CN,,✔,5050,,3v,,,,,,,,,,,,,,,Domed,Square
+SFQ-43,San’an,N/A,CN,,✔,3535,,3v
+SFS80,San’an,N/A,CN,,✔,3535,,3v
+SFQ55,San’an ,N/A,CN,,✔,5050,,3v
+SFN60,San’an ,N/A,CN,,✔,5050,,3v
+TN3535,LatticePower,TN3535 (https://lichtundstrom-blog.de/files/LatticePower%20TN3535%20LED%20LBQ3-70-80_075%20TN_Data%20Sheet%20A02.pdf),CN,,✔,3535,3.45x3.45,3v,2.7,3.1,,3 A,,,,koef3 (https://budgetlightforum.com/t/led-test-review-latticepower-tn3535-5000-k-90-cri-6500-k-70-cri-color-kit-1a-1b/222345),,"2700K,3000K,3500K,4000K,5000K,5700K,6500K",90,70,,,Domed,Square,Single ,Flip chip,,,120°,,,,✔,,150°C,Typ. 3.0 ℃/W,,,,,, -40 – 125 °C, -40 – 105 °C
+LMP W5050SQ3,,N/A,CN,,✔,5050,,,,,,,,,,,,,,,,,Flat,Round,Single 
+Moonled 3535,Moonleds (https://www.moon-leds.com/),MN-S3535 (https://drive.google.com/file/d/19ulvJyXZ_dLGjlFG9XZ2g7rS3NGL8Yny/view),CN,,✔,3535,3.45x3.45,3v,,,,1 A,1.2 A,,,Link (https://budgetlightforum.com/t/mystery-97-cri-3535-leds-from-moonleds/222081/72),,"2600K-2900K, 2900K-3200K,3200K-3800K,4200K-5200K,5200K-6000K,6000K-6500K",97,,,,Domed,Square,Single ,,,,120°,,,,,,125 °C,typ. 8 ℃/W,,50000,10mA,,, -40 – 100 °C, -40 – 100 °C
